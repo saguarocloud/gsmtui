@@ -12,7 +12,7 @@ ratatui = "0.29"
 crossterm = "0.29"
 
 # Google Cloud Secret Manager
-google-cloud-secretmanager-v1 = "1.1"
+google-cloud-secretmanager-v1 = "1.3"
 
 # Google Cloud Resource Manager (for listing projects)
 google-cloud-resourcemanager-v3 = "1"
